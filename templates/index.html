@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>XML to Excel Converter</title>
+    <title>Conversor de XML para Excel</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <div class="container">
         <div class="header">
-            <h1>🔄 XML to Excel Converter</h1>
-            <p class="subtitle">Upload multiple XML files and convert them to Excel with automatic schema grouping</p>
+            <h1>🔄 Conversor de XML para Excel</h1>
+            <p class="subtitle">Envie vários arquivos XML e converta-os para Excel com agrupamento automático por esquema</p>
         </div>
 
         <div class="main-section">
@@ -20,34 +20,34 @@
                     <polyline points="17 8 12 3 7 8"></polyline>
                     <line x1="12" y1="3" x2="12" y2="15"></line>
                 </svg>
-                <h2>Drag & Drop XML Files Here</h2>
-                <p>or</p>
+                <h2>Arraste e solte arquivos XML aqui</h2>
+                <p>ou</p>
                 <label for="fileInput" class="file-input-label">
-                    Browse Files
+                    Procurar arquivos
                 </label>
                 <input type="file" id="fileInput" multiple accept=".xml" style="display: none;">
                 <p class="file-info">
-                    <small>Max 500 files • Up to 10MB each • XML format required</small>
+                    <small>Máx. 500 arquivos • Até 10 MB cada • Formato XML obrigatório</small>
                 </p>
             </div>
 
             <form id="uploadForm" style="display: none;">
                 <div class="file-list-section">
-                    <h3>Selected Files:</h3>
+                    <h3>Arquivos selecionados:</h3>
                     <ul id="fileList" class="file-list"></ul>
-                    <button type="button" class="btn-secondary" onclick="clearFiles()">Clear Files</button>
+                    <button type="button" class="btn-secondary" onclick="clearFiles()">Limpar arquivos</button>
                 </div>
 
                 <button type="submit" class="btn-primary" id="submitBtn">
-                    <span class="button-text">Convert to Excel</span>
+                    <span class="button-text">Converter para Excel</span>
                     <span class="loading-spinner" style="display: none;">⟳</span>
                 </button>
             </form>
         </div>
 
         <div id="errorContainer" class="error-container" style="display: none;">
-            <div class="error-content">
-                <strong>Error:</strong>
+                <div class="error-content">
+                <strong>Erro:</strong>
                 <p id="errorMessage"></p>
             </div>
             <button class="error-close" onclick="clearError()">✕</button>
@@ -55,7 +55,7 @@
 
         <div id="warningContainer" class="warning-container" style="display: none;">
             <div class="warning-content">
-                <strong>⚠ Warnings:</strong>
+                <strong>⚠ Avisos:</strong>
                 <p id="warningMessage"></p>
             </div>
             <button class="warning-close" onclick="clearWarning()">✕</button>
@@ -63,7 +63,7 @@
 
         <div id="successContainer" class="success-container" style="display: none;">
             <div class="success-content">
-                <strong>✓ Success!</strong>
+                <strong>✓ Sucesso!</strong>
                 <p id="successMessage"></p>
                 <div id="metadataContainer"></div>
             </div>
