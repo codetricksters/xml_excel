@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML to Excel Converter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔄 XML to Excel Converter</h1>
+            <p class="subtitle">Upload multiple XML files and convert them to Excel with automatic schema grouping</p>
+        </div>
+
+        <div class="main-section">
+            <div class="upload-area" id="uploadArea">
+                <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <h2>Drag & Drop XML Files Here</h2>
+                <p>or</p>
+                <label for="fileInput" class="file-input-label">
+                    Browse Files
+                </label>
+                <input type="file" id="fileInput" multiple accept=".xml" style="display: none;">
+                <p class="file-info">
+                    <small>Max 20 files • Up to 10MB each • XML format required</small>
+                </p>
+            </div>
+
+            <form id="uploadForm" style="display: none;">
+                <div class="file-list-section">
+                    <h3>Selected Files:</h3>
+                    <ul id="fileList" class="file-list"></ul>
+                    <button type="button" class="btn-secondary" onclick="clearFiles()">Clear Files</button>
+                </div>
+
+                <button type="submit" class="btn-primary" id="submitBtn">
+                    <span class="button-text">Convert to Excel</span>
+                    <span class="loading-spinner" style="display: none;">⟳</span>
+                </button>
+            </form>
+        </div>
+
+        <div id="errorContainer" class="error-container" style="display: none;">
+            <div class="error-content">
+                <strong>Error:</strong>
+                <p id="errorMessage"></p>
+            </div>
+            <button class="error-close" onclick="clearError()">✕</button>
+        </div>
+
+        <div id="warningContainer" class="warning-container" style="display: none;">
+            <div class="warning-content">
+                <strong>⚠ Warnings:</strong>
+                <p id="warningMessage"></p>
+            </div>
+            <button class="warning-close" onclick="clearWarning()">✕</button>
+        </div>
+
+        <div id="successContainer" class="success-container" style="display: none;">
+            <div class="success-content">
+                <strong>✓ Success!</strong>
+                <p id="successMessage"></p>
+                <div id="metadataContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

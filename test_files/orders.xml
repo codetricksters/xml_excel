@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order>
+    <order_id>ORD-2024-001</order_id>
+    <customer_id>1</customer_id>
+    <order_date>2024-01-15</order_date>
+    <total_amount>2548.97</total_amount>
+    <status>Delivered</status>
+    <shipping_address>
+      <street>123 Main St</street>
+      <city>New York</city>
+      <state>NY</state>
+      <zip>10001</zip>
+    </shipping_address>
+  </order>
+  <order>
+    <order_id>ORD-2024-002</order_id>
+    <customer_id>2</customer_id>
+    <order_date>2024-02-10</order_date>
+    <total_amount>1899.50</total_amount>
+    <status>Processing</status>
+    <shipping_address>
+      <street>456 Oak Ave</street>
+      <city>Toronto</city>
+      <province>ON</province>
+      <postal>M1A 1B1</postal>
+    </shipping_address>
+  </order>
+  <order>
+    <order_id>ORD-2024-003</order_id>
+    <customer_id>3</customer_id>
+    <order_date>2024-02-20</order_date>
+    <total_amount>3299.99</total_amount>
+    <status>Shipped</status>
+    <shipping_address>
+      <street>789 Pine Rd</street>
+      <city>Los Angeles</city>
+      <state>CA</state>
+      <zip>90001</zip>
+    </shipping_address>
+  </order>
+</orders>

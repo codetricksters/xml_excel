@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customers>
+  <customer>
+    <id>1</id>
+    <name>Alice Johnson</name>
+    <email>alice.johnson@example.com</email>
+    <phone>555-0001</phone>
+    <country>USA</country>
+    <status>Active</status>
+  </customer>
+  <customer>
+    <id>2</id>
+    <name>Bob Smith</name>
+    <email>bob.smith@example.com</email>
+    <phone>555-0002</phone>
+    <country>Canada</country>
+    <status>Active</status>
+  </customer>
+  <customer>
+    <id>3</id>
+    <name>Carol White</name>
+    <email>carol.white@example.com</email>
+    <phone>555-0003</phone>
+    <country>USA</country>
+    <status>Inactive</status>
+  </customer>
+</customers>

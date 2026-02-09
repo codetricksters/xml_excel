@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <sku>PROD-001</sku>
+    <title>Laptop Pro</title>
+    <price>1299.99</price>
+    <category>Electronics</category>
+    <stock>45</stock>
+    <supplier>TechVendor Inc</supplier>
+  </product>
+  <product>
+    <sku>PROD-002</sku>
+    <title>USB-C Cable</title>
+    <price>19.99</price>
+    <category>Accessories</category>
+    <stock>500</stock>
+    <supplier>CableWorks Ltd</supplier>
+  </product>
+  <product>
+    <sku>PROD-003</sku>
+    <title>Wireless Mouse</title>
+    <price>49.99</price>
+    <category>Accessories</category>
+    <stock>150</stock>
+    <supplier>PeripheralPro</supplier>
+  </product>
+</products>

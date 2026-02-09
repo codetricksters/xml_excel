@@ -1,0 +1,51 @@
+# Ignore Python cache and virtual environments
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation and test files (optional, include if needed)
+# REMOVE THESE LINES IF YOU WANT THEM IN THE CONTAINER
+test_files/
+*.md
+DEPLOYMENT.md
+IMPLEMENTATION.md
+TESTING.md
+README_WINDOWS.md
+
+# PyInstaller and build artifacts
+*.spec
+build_exe.py
+
+# uv lock files (if using uv package manager)
+uv.lock

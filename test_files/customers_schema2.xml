@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clients>
+  <client>
+    <customer_id>101</customer_id>
+    <full_name>David Brown</full_name>
+    <contact_email>david.brown@example.com</contact_email>
+    <phone_number>555-0004</phone_number>
+    <region>North America</region>
+    <account_status>Premium</account_status>
+  </client>
+  <client>
+    <customer_id>102</customer_id>
+    <full_name>Emma Davis</full_name>
+    <contact_email>emma.davis@example.com</contact_email>
+    <phone_number>555-0005</phone_number>
+    <region>Europe</region>
+    <account_status>Standard</account_status>
+  </client>
+  <client>
+    <customer_id>103</customer_id>
+    <full_name>Frank Miller</full_name>
+    <contact_email>frank.miller@example.com</contact_email>
+    <phone_number>555-0006</phone_number>
+    <region>Asia</region>
+    <account_status>Premium</account_status>
+  </client>
+</clients>
